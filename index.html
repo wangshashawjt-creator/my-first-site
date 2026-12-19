@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王沙沙 · 室内设计师</title>
+  <style>
+    :root { --ink:#1c1c1c; --muted:#8a8378; --line:#e6e1d8; --bg:#eef2f6; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      background:var(--bg); color:var(--ink);
+      font-family:-apple-system,"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+      line-height:1.75; -webkit-font-smoothing:antialiased;
+    }
+    .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+
+    /* 顶部 */
+    header { padding:96px 0 72px; border-bottom:1px solid var(--line); }
+    .tag { font-size:12px; letter-spacing:.28em; color:var(--muted); text-transform:uppercase; }
+    h1 {
+      font-family:"Songti SC","Noto Serif SC",serif;
+      font-size:52px; font-weight:600; letter-spacing:.04em;
+      margin:20px 0 14px; line-height:1.25;
+    }
+    .lead { font-size:17px; color:#4a463f; max-width:520px; }
+
+    /* 区块 */
+    section { padding:64px 0; border-bottom:1px solid var(--line); }
+    h2 { font-size:13px; letter-spacing:.24em; color:var(--muted); font-weight:500; margin-bottom:32px; }
+
+    .works { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .work {
+      background:#fff; border:1px solid var(--line); border-radius:4px;
+      padding:26px 22px; transition:.25s ease;
+    }
+    .work:hover { transform:translateY(-4px); box-shadow:0 14px 34px rgba(28,28,28,.08); }
+    .work .no { font-size:11px; color:var(--muted); letter-spacing:.2em; }
+    .work h3 { font-size:18px; font-weight:600; margin:10px 0 8px; }
+    .work p { font-size:13px; color:#6f6a62; }
+
+    .facts { display:flex; gap:56px; flex-wrap:wrap; }
+    .fact b { display:block; font-family:"Songti SC",serif; font-size:34px; font-weight:600; }
+    .fact span { font-size:13px; color:var(--muted); }
+
+    footer { padding:56px 0 88px; font-size:14px; color:#4a463f; }
+    footer a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--ink); padding-bottom:2px; }
+    .hint { margin-top:28px; font-size:12px; color:var(--muted); }
+
+    @media (max-width:1000px) {
+      header { padding:64px 0 48px; }
+      h1 { font-size:34px; }
+      .works { grid-template-columns:1fr; }
+      .facts { gap:28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="wrap">
+    <div class="tag">Interior Design · Nanjing</div>
+    <h1>把空间，做成你想住进去的样子</h1>
+    <p class="lead">
+      我是王沙沙，室内设计师。做过住宅、民宿、小商业空间。
+      这个网站是我的第一个亲手做的作品 —— 从一行代码开始。
+    </p>
+  </header>
+
+  <section class="wrap">
+    <h2>选 择 作 品</h2>
+    <div class="works">
+      <div class="work">
+        <div class="no">01</div>
+        <h3>油坊桥 LOFT</h3>
+        <p>38㎡ 双层小户型，双钥匙改造，两人一猫的独居方案。</p>
+      </div>
+      <div class="work">
+        <div class="no">02</div>
+        <h3>农村自建房</h3>
+        <p>200㎡ 老宅翻新，一层保留棋牌室的烟火气，二层做安静的卧区。</p>
+      </div>
+      <div class="work">
+        <div class="no">03</div>
+        <h3>民宿改造</h3>
+        <p>6 间客房的动线与收纳重排，把整理癖变成设计语言。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>关 于</h2>
+    <div class="facts">
+      <div class="fact"><b>11</b><span>年设计从业</span></div>
+      <div class="fact"><b>3</b><span>类空间专长</span></div>
+      <div class="fact"><b>∞</b><span>还在学新东西</span></div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    想聊聊你的空间？<a href="mailto:你的邮箱@example.com">写封邮件给我</a>
+    <div class="hint">本站由我本人用 AI 编程独立完成，没有模板、没有外包。</div>
+  </footer>
+
+</body>
+</html>
+
